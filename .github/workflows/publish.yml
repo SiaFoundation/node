@@ -17,7 +17,7 @@ concurrency:
 jobs:
   docker:
     name: Publish Docker
-    runs-on: tenki-standard-autoscale
+    runs-on: luxor-ubuntu-autoscale
     permissions:
       packages: write
       contents: read
